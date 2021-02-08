@@ -28,7 +28,7 @@ El juego está completamente desarrollado mediante [uAdventure](https://github.c
  
 ### 1.2. Dinámicas
 #### 1.2.1. Objetivo principal
-El objetivo principal es el mismo que en el capítulo anterior, concienciar, pero en un ambiente distinto. Ya no es una entrevista de trabajo, sino que ahora hay que lidiar con los compañeros de trabajo, donde queremos que el jugador se pueda sentir indentificado, que plasme en la partida las decisiones que tomaría en su vida diaria frente a personas con personalidades parecias a los personajes secundarios.
+El objetivo principal es el mismo que en el capítulo anterior, concienciar, pero en un ambiente distinto. Ya no es una entrevista de trabajo, sino que ahora hay que lidiar con los compañeros de trabajo, donde queremos que el jugador se pueda sentir identificado, que plasme en la partida las decisiones que tomaría en su vida diaria frente a personas con personalidades parecidas a los personajes secundarios.
  
 ### 1.2.2. Ganar/Perder
  
@@ -37,7 +37,7 @@ No existe un concepto de ganar o perder en este juego. Lo que se intenta desde e
 Por tanto, la partida está pensada para que el jugador pueda llegar hasta el final, independientemente de sus elecciones.
  
 ### 1.3. Estética
-Se usan elementos 2D que representen lo mejor posible la realidad.
+Se usan elementos 2D que representan lo mejor posible la realidad.
  
 ## 2. Contenido
 ### 2.1. Personajes
@@ -75,9 +75,9 @@ Alexis Fernández, protagonista del capítulo anterior _**Lo que hay que aguanta
  
 - **Escena 2**: hall del edificio, donde se puede interactuar con las escaleras o con el portero; en cualquier caso, el portero te hablará y te dirá que qué quieres y quién eres. Luego, aparece _Baltasar Manjón_ el jefe, quien te llevará a tu puesto de trabajo.
  
-- **Escena 3**: puesto de trabajo, donde Balta te introduce a la mesa donde vas a trabajar y te presenta a uno de tus nuevos compañeros [Luis](#luis_). Tras esta conversación, el jefe se va y llega el nuevo compañero, [Jonathan](#Jony). A partir, de este momento se puede interactuar tanto con Luis, como con Jonathan. Ambos harán sus respectivas presentaciones y te invitarán a ir a tomar algo con el grupo de compañeros con los que se juntan en la cafetería en el descanso. El jugador tomará la decisión de ir con el grupo que quiera.
+- **Escena 3**: puesto de trabajo, donde Balta te introduce a la mesa donde vas a trabajar y te presenta a uno de tus nuevos compañeros [Luis](#luis_). Tras esta conversación, el jefe se va y llega el nuevo compañero, [Jonathan](#Jony). A partir de este momento se puede interactuar tanto con Luis, como con Jonathan. Ambos harán sus respectivas presentaciones y te invitarán a ir a tomar algo con el grupo de compañeros con los que se juntan en la cafetería en el descanso. El jugador tomará la decisión de ir con el grupo que quiera.
  
-- **Escena 4**: escena de elección de grupo, donde saltará una pregunta para el juagdor donde se le preguntará con qué grupo quiere ir a la cafetería.
+- **Escena 4**: escena de elección de grupo, donde saltará una pregunta para el jugador donde se le preguntará con qué grupo quiere ir a la cafetería.
  
 - **Escena 5**: cafetería, donde tendrán lugar las conversaciones con los grupos.
  
