@@ -18,6 +18,7 @@ El juego está completamente desarrollado mediante [uAdventure](https://github.c
 ## Versiones del documento
 - Versión 1.0 12/01/2021
 - Versión 2.0 07/12/2021
+- Versión 2.1 10/12/2021
  
 ## 1. Jugabilidad
 ### 1.1. Mecánicas
