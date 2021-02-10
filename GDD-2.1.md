@@ -90,4 +90,5 @@ Alexis Fernández, protagonista del capítulo anterior _**Lo que hay que aguanta
 
 ## 4.Agradecimientos
 Queremos agradecer especialmente a Baltasar (nuestro profesor de la asignatura), a [Víctor](https://github.com/Victorma) y a Cristina por habernos guiado y ayudado con todas las herramientas y consejos que hemos usado en el proyecto. 
+
 También agradecer a nuestros compañeros de clase, quienes nos han aportado _feedback_ respecto al juego, además de haber estado siempre disponibles para resolver dudas y a aquellas personas externas que también nos aportaron su ayuda probando el juego y dándonos nuevas ideas.
