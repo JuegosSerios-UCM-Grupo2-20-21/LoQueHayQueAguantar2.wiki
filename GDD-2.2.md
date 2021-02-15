@@ -2,7 +2,7 @@
 ## Resumen
 - **Género**: juego serio de aventura gráfica
 - **Modos:** un jugador
-- **Público Objetivo**: a partir de 13 años
+- **Público Objetivo**: a partir de 16 años
 - **Plataforma**: PC (teclado y ratón)
 - **V2.2**
  
