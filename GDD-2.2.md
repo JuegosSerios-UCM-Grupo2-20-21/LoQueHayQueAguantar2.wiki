@@ -4,7 +4,7 @@
 - **Modos:** un jugador
 - **Público Objetivo**: a partir de 13 años
 - **Plataforma**: PC (teclado y ratón)
-- **V1.0**
+- **V2.2**
  
 Desarrollado por [Ana Martín](https://github.com/anmartan), [Paula Martínez](https://github.com/pamart24) y [Stiven Arias](https://github.com/StAincrad) para la asignatura de Juegos Serios de la Universidad Complutense de Madrid.
  
@@ -19,6 +19,7 @@ El juego está completamente desarrollado mediante [uAdventure](https://github.c
 - Versión 1.0 12/01/2021
 - Versión 2.0 07/12/2021
 - Versión 2.1 10/12/2021
+- Versión 2.2 14/02/2021
  
 ## 1. Jugabilidad
 ### 1.1. Mecánicas
