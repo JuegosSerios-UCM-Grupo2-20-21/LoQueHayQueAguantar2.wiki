@@ -96,7 +96,6 @@ Alexis Fernández, protagonista del capítulo anterior _**Lo que hay que aguanta
  
 - **Escena 5**: cafetería, donde tendrán lugar las conversaciones con los grupos.
  
-### 2.2. Interfaces y escenarios
  
  
 ## 3. Referencias
