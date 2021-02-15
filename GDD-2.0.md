@@ -4,7 +4,7 @@
 - **Modos:** un jugador
 - **Público Objetivo**: a partir de 13 años
 - **Plataforma**: PC (teclado y ratón)
-- **V1.0**
+- **V2.0**
  
 Desarrollado por [Ana Martín](https://github.com/anmartan), [Paula Martínez](https://github.com/pamart24) y [Stiven Arias](https://github.com/StAincrad) para la asignatura de Juegos Serios de la Universidad Complutense de Madrid.
  
